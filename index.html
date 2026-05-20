@@ -1,215 +1,1157 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="description" content="Soy Ernesto Lomar, desarrollador de software, actualmente trabajo con el cargo de Embedded software developer pero también trabajo como Freelance.">
-    <meta name="robots" content="index, follow">
-    <meta name="keywords" content="Ernesto Lomar, programador, software embebido, sistema de prepago, san luis potosí, desarrollador, freelance, mario ernesto lopez martinez, mario ernesto lópez martínez">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="index.css" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Ranchers&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=RocknRoll+One&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="shortcut icon" href="yo.png" type="image/x-icon" />
-    <title>Ernesto Lomar</title>
-  </head>
-  <body
-    ondragstart="return false"
-    onselectstart="return false"
-    oncontextmenu="return false"
-    id="body"
-  >
-    <header class="header">
-      <nav class="nav">
-        <div class="nav__elemento">
-          <h1 class="titulo-el">Ernesto Lomar</h1>
-        </div>
-        <div class="nav__elemento">
-          <ul class="nav__elemento-ul">
-            <li><a href="index.html" class="nav__elemento-ul-li">Inicio</a></li>
-            <li><a href="#sobremi" class="nav__elemento-ul-li">Sobre mi</a></li>
-            <li>
-              <a href="#proyectos" class="nav__elemento-ul-li">Proyectos</a>
-            </li>
-            <li class="tema">Tema <span id="tema">claro</span></li>
-            <input type="checkbox" id="switch" />
-            <label for="switch" class="lbl"></label>
-          </ul>
-        </div>
-      </nav>
-      <div class="contenedorflex">
-        <div class="header-elemento img-fondo">
-          <img src="ernestolomar_personaje.png" alt="" />
-        </div>
-        <div class="header-elemento">
-          <h2 class="titulo-dw" id="titulo-dw">Programador</h2>
-          <p id="p-info">
-            Me he especializado en el desarrollo de aplicaciones móviles, software de escritorio, 
-            proyectos relacionados con visión artificial, paginas/sitios/aplicaciones web, desarrollo 
-            de software embebido y programación de microcontroladores y microprocesadores.
-          </p>
-          <button id="btn-trabajos">
-            Ver trabajos<i class="fas fa-arrow-right"></i>
-          </button>
-        </div>
-      </div>
-    </header>
-    <div class="contenedor-sobremi" id="sobremi">
-      <div class="sobremi">
-        <h2 class="titulo-sobremi">Acerca de mi</h2>
-        <p>
-          Hola, soy Ernesto Lomar, programador en distintas areas tecnológicas.
-          Apasionado con todo lo relacionado a la tecnología, enfocado en la
-          creación de software y la capacitación a personal. Soy una persona muy alegre, responsable,
-          amistoso, empático, respetuoso y ético. Actualmente soy estudiante universitario y trabajo 
-          para una empresa mexicana ocupando el cargo de Embedded Software Developer a la vez que realizo 
-          proyectos como Freelance.
-        </p>
-      </div>
-      <div class="sobremi">
-        <img src="ernesto_lomar.jpg" alt="" />
-      </div>
-    </div>
-    <div class="contenedor-titulo-trabajos" id="proyectos">
-      <img src="titulo_trabajos.png" alt="" />
-    </div>
-    <h2 class="trabajos" id="proyectos">Trabajos</h2>
-    <div class="contenedor-trabajos">
-      <div class="proyecto">
-        <img src="paradise.jpg" alt="PARADISE" id="paradise" />
-        <p>
-          Sitio Web para venta de casas, creado con HTML5, CSS3, JavaScript, PHP y base de datos MySQL.
-        </p>
-      </div>
-      <div class="proyecto">
-        <img src="barriles.png" alt="Proyecto de visión artificial" id="carreradebarriles"/>
-        <p>Proyecto realizado en python implementando visión artificial para carrera de barriles.
-        </p>
-      </div>
-      <div class="proyecto">
-        <img src="arduino_gps.jpg" alt="Proyecto de GPS en Arduino" id="arduinogps" />
-        <p>Proyecto realizado en Arduino para el envió de coordenadas GPS mediante protocolo TCP/IP desde 
-          un modem Quectel.
-        </p>
-      </div>
-      <div class="proyecto">
-        <img src="sistema_preprago.jpeg" alt="Sistema de prepago para el area de logística." id="prepago" />
-        <p>
-          Sistema de prepago para el area de logística.
-        </p>
-      </div>
-      <div class="proyecto">
-        <img src="terminal.png" alt="Desarrollo de software de terminal NFC para la comunicación con tarjetas Mifare Desfire EV2 🔐👨🏻‍💻." id="terminal" />
-        <p>
-          Desarrollo de software de terminal NFC para la comunicación con tarjetas Mifare Desfire EV2 🔐👨🏻‍💻.
-        </p>
-      </div>
-      <div class="proyecto">
-        <img src="prueba_tablillas.png" alt="Sistema de prepago para el area de logística." id="prueba_tablillas" />
-        <p>
-          Software de testing para tablillas de validadores/boleteras.
-        </p>
-      </div>
-    </div>
-    <div class="cajacontenedorclientes">
-      <h2 class="titulo-clientes" id="titulo-habilidades">Mis Habilidades</h2>
-      <div class="cajaclientes">
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-        <div class="cliente"></div>
-      </div>
-    </div>
-    <div class="footer" id="footer">
-      <div class="inffo">
-        <h2 class="titulo-paradise">Mas Sobre Mi</h2>
-        <p>
-          Soy del estado de San Luis Potosí, estoy cursando actualmente la
-          ingeniería en software y sistemas computacionales.
-        </p>
-        <a
-          href="https://www.facebook.com/ErnestoLomar18"
-          target="_blanck"
-          class="iconos"
-          ><i class="fab fa-facebook-square icono"></i
-        ></a>
-        <a href="mailto: marioernestolomar@proton.me" class="iconos"
-          ><i class="fas fa-envelope icono"></i
-        ></a>
-      </div>
-      <div class="inffo">
-        <h2 class="titulo-navegacion">NAVEGACIÓN</h2>
-        <ul class="ul__navegacion">
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="#sobremi">Sobre Mi</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#footer">Contacto</a></li>
-        </ul>
-      </div>
-      <div class="inffo">
-        <h2 class="titulo-ubicacion">Contacto</h2>
-        <ul class="ul__ubicacion">
-          <li>
-            <i class="fab fa-whatsapp"></i
-            ><a href="https://wa.link/evdojb"> WhatsApp</a>
-          </li>
-          <li>
-            <i class="far fa-envelope"></i
-            ><a href="mailto:marioernestoficial@gmail.com"
-              > marionernestolomar@proton.me</a
-            >
-          </li>
-          <li>
-            <i class="fab fa-linkedin-in"></i
-            ><a href="https://www.linkedin.com/in/ernesto-lomar-730373211"
-              > LinkedIn</a
-            >
-          </li>
-        </ul>
-      </div>
-      <div class="line"></div>
-      <h2 class="copy">© Copyright 2022 - Todos los derechos reservados - Ernesto Lomar</h2>
-    </div>
-    <script
-      src="https://kit.fontawesome.com/6cb61f14da.js"
-      crossorigin="anonymous"
-    ></script>
-    <script src="main.js"></script>
-  </body>
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Mario Ernesto López — Ingeniero de Software Senior</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+            rel="stylesheet"
+        />
+
+        <style>
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            :root {
+                --bg: #f9f8f6;
+                --surface: #ffffff;
+                --text: #1a1a18;
+                --muted: #6b6b67;
+                --faint: #d4d2cb;
+                --accent: #1a1a18;
+                --tag-bg: #efefec;
+                --tag-text: #3c3c39;
+                --border: #e2e0da;
+                --nav-bg: rgba(249, 248, 246, 0.9);
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+            body {
+                font-family: "DM Sans", sans-serif;
+                background: var(--bg);
+                color: var(--text);
+                font-size: 16px;
+                line-height: 1.7;
+                -webkit-font-smoothing: antialiased;
+            }
+
+            /* NAV */
+            nav {
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                z-index: 100;
+                background: var(--nav-bg);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border-bottom: 1px solid var(--border);
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 clamp(1.5rem, 6vw, 5rem);
+                height: 60px;
+            }
+            .nav-logo {
+                font-family: "Playfair Display", serif;
+                font-size: 18px;
+                font-weight: 700;
+                letter-spacing: -0.5px;
+                color: var(--text);
+                text-decoration: none;
+            }
+            .nav-links {
+                display: flex;
+                gap: 2rem;
+                list-style: none;
+            }
+            .nav-links a {
+                font-size: 13px;
+                font-weight: 400;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                color: var(--muted);
+                text-decoration: none;
+                transition: color 0.2s;
+            }
+            .nav-links a:hover {
+                color: var(--text);
+            }
+
+            /* LAYOUT */
+            .container {
+                max-width: 900px;
+                margin: 0 auto;
+                padding: 0 clamp(1.5rem, 6vw, 2.5rem);
+            }
+
+            section {
+                padding: 7rem 0;
+            }
+            section + section {
+                border-top: 1px solid var(--border);
+            }
+
+            .section-label {
+                font-size: 11px;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: var(--muted);
+                font-weight: 500;
+                margin-bottom: 3rem;
+            }
+
+            /* HERO */
+            #hero {
+                padding-top: 140px;
+                padding-bottom: 7rem;
+                min-height: 90vh;
+                display: flex;
+                align-items: center;
+            }
+            .hero-inner {
+                max-width: 900px;
+                margin: 0 auto;
+                padding: 0 clamp(1.5rem, 6vw, 2.5rem);
+            }
+            .hero-tag {
+                display: inline-block;
+                font-size: 12px;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: var(--muted);
+                border: 1px solid var(--border);
+                padding: 6px 14px;
+                border-radius: 100px;
+                margin-bottom: 2.5rem;
+                font-weight: 400;
+            }
+            .hero-name {
+                font-family: "Playfair Display", serif;
+                font-size: clamp(3rem, 7vw, 5.5rem);
+                font-weight: 700;
+                line-height: 1.05;
+                letter-spacing: -2px;
+                color: var(--text);
+                margin-bottom: 1.5rem;
+            }
+            .hero-name em {
+                font-style: italic;
+                color: var(--muted);
+            }
+            .hero-sub {
+                font-size: clamp(1rem, 2vw, 1.2rem);
+                color: var(--muted);
+                font-weight: 300;
+                max-width: 540px;
+                line-height: 1.6;
+                margin-bottom: 3rem;
+            }
+            .hero-cta {
+                display: flex;
+                gap: 1rem;
+                flex-wrap: wrap;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 12px 24px;
+                font-size: 14px;
+                font-family: "DM Sans", sans-serif;
+                font-weight: 400;
+                letter-spacing: 0.02em;
+                text-decoration: none;
+                border-radius: 6px;
+                transition: all 0.2s;
+                cursor: pointer;
+                border: none;
+            }
+            .btn-primary {
+                background: var(--text);
+                color: var(--bg);
+            }
+            .btn-primary:hover {
+                background: #333330;
+            }
+            .btn-outline {
+                background: transparent;
+                color: var(--text);
+                border: 1px solid var(--border);
+            }
+            .btn-outline:hover {
+                border-color: var(--text);
+            }
+
+            .hero-scroll {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                margin-top: 5rem;
+                color: var(--muted);
+                font-size: 12px;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+            }
+            .scroll-line {
+                width: 40px;
+                height: 1px;
+                background: var(--faint);
+            }
+
+            /* SOBRE MÍ */
+            .about-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 5rem;
+                align-items: start;
+            }
+            .about-text h2 {
+                font-family: "Playfair Display", serif;
+                font-size: clamp(1.8rem, 3vw, 2.6rem);
+                font-weight: 700;
+                line-height: 1.2;
+                letter-spacing: -0.8px;
+                margin-bottom: 1.5rem;
+            }
+            .about-text p {
+                color: var(--muted);
+                font-size: 15px;
+                line-height: 1.8;
+                margin-bottom: 1.2rem;
+            }
+            .about-stats {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+            .stat-card {
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                padding: 1.5rem;
+            }
+            .stat-number {
+                font-family: "Playfair Display", serif;
+                font-size: 2.4rem;
+                font-weight: 700;
+                line-height: 1;
+                letter-spacing: -1px;
+                margin-bottom: 0.4rem;
+            }
+            .stat-label {
+                font-size: 12px;
+                color: var(--muted);
+                line-height: 1.4;
+                font-weight: 300;
+            }
+
+            /* EXPERIENCIA */
+            .exp-item {
+                display: grid;
+                grid-template-columns: 200px 1fr;
+                gap: 3rem;
+                padding-bottom: 4rem;
+                margin-bottom: 4rem;
+                border-bottom: 1px solid var(--border);
+            }
+            .exp-item:last-child {
+                border-bottom: none;
+                margin-bottom: 0;
+            }
+            .exp-meta {
+                padding-top: 3px;
+            }
+            .exp-date {
+                font-size: 12px;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 0.5rem;
+            }
+            .exp-company {
+                font-size: 14px;
+                font-weight: 500;
+                color: var(--text);
+            }
+            .exp-location {
+                font-size: 12px;
+                color: var(--muted);
+                margin-top: 4px;
+            }
+            .exp-title {
+                font-family: "Playfair Display", serif;
+                font-size: 1.35rem;
+                font-weight: 700;
+                letter-spacing: -0.3px;
+                margin-bottom: 1rem;
+            }
+            .exp-desc {
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.8;
+                margin-bottom: 1.2rem;
+            }
+            .exp-bullets {
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 0.7rem;
+            }
+            .exp-bullets li {
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.7;
+                padding-left: 1.2rem;
+                position: relative;
+            }
+            .exp-bullets li::before {
+                content: "–";
+                position: absolute;
+                left: 0;
+                color: var(--faint);
+            }
+
+            /* PROYECTOS */
+            .projects-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+            .project-card {
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 12px;
+                padding: 2rem;
+                transition:
+                    border-color 0.2s,
+                    transform 0.2s;
+                position: relative;
+                overflow: hidden;
+            }
+            .project-card:hover {
+                border-color: var(--text);
+                transform: translateY(-2px);
+            }
+            .project-card.featured {
+                grid-column: 1 / -1;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+                align-items: start;
+            }
+            .project-index {
+                font-family: "Playfair Display", serif;
+                font-size: 3rem;
+                font-weight: 700;
+                color: var(--faint);
+                line-height: 1;
+                margin-bottom: 1.5rem;
+            }
+            .project-name {
+                font-size: 1.1rem;
+                font-weight: 500;
+                letter-spacing: -0.2px;
+                margin-bottom: 0.7rem;
+            }
+            .project-desc {
+                font-size: 13.5px;
+                color: var(--muted);
+                line-height: 1.7;
+                margin-bottom: 1.5rem;
+            }
+            .project-stack {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+            .tag {
+                display: inline-block;
+                font-size: 11px;
+                letter-spacing: 0.04em;
+                font-weight: 400;
+                padding: 4px 10px;
+                border-radius: 4px;
+                background: var(--tag-bg);
+                color: var(--tag-text);
+            }
+
+            /* HABILIDADES */
+            .skills-layout {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 3rem;
+            }
+            .skill-group h3 {
+                font-size: 13px;
+                font-weight: 500;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: var(--text);
+                margin-bottom: 1.2rem;
+                padding-bottom: 0.8rem;
+                border-bottom: 1px solid var(--border);
+            }
+            .skill-group ul {
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 0.6rem;
+            }
+            .skill-group li {
+                font-size: 14px;
+                color: var(--muted);
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .skill-group li::before {
+                content: "";
+                width: 4px;
+                height: 4px;
+                border-radius: 50%;
+                background: var(--faint);
+                flex-shrink: 0;
+            }
+            .skill-group li strong {
+                color: var(--text);
+                font-weight: 500;
+            }
+
+            /* CONTACTO */
+            .contact-inner {
+                max-width: 640px;
+            }
+            .contact-inner h2 {
+                font-family: "Playfair Display", serif;
+                font-size: clamp(2rem, 4vw, 3.2rem);
+                font-weight: 700;
+                letter-spacing: -1px;
+                line-height: 1.1;
+                margin-bottom: 1.5rem;
+            }
+            .contact-inner p {
+                color: var(--muted);
+                font-size: 15px;
+                line-height: 1.8;
+                margin-bottom: 2.5rem;
+            }
+            .contact-links {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .contact-link {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 1.2rem 1.5rem;
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                text-decoration: none;
+                color: var(--text);
+                font-size: 14px;
+                transition: all 0.2s;
+            }
+            .contact-link:hover {
+                border-color: var(--text);
+                transform: translateX(4px);
+            }
+            .contact-link span {
+                color: var(--muted);
+                font-size: 13px;
+            }
+            .contact-link-arrow {
+                font-size: 18px;
+                color: var(--faint);
+                transition: color 0.2s;
+            }
+            .contact-link:hover .contact-link-arrow {
+                color: var(--text);
+            }
+
+            /* FOOTER */
+            footer {
+                border-top: 1px solid var(--border);
+                padding: 2rem 0;
+                color: var(--muted);
+                font-size: 13px;
+            }
+            footer .container {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+
+            /* ANIMATIONS */
+            .reveal {
+                opacity: 0;
+                transform: translateY(24px);
+                transition:
+                    opacity 0.7s ease,
+                    transform 0.7s ease;
+            }
+            .reveal.visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            /* RESPONSIVE */
+            @media (max-width: 720px) {
+                .nav-links {
+                    display: none;
+                }
+                .about-grid {
+                    grid-template-columns: 1fr;
+                    gap: 3rem;
+                }
+                .exp-item {
+                    grid-template-columns: 1fr;
+                    gap: 0.5rem;
+                }
+                .exp-meta {
+                    display: flex;
+                    gap: 1rem;
+                    align-items: baseline;
+                }
+                .projects-grid {
+                    grid-template-columns: 1fr;
+                }
+                .project-card.featured {
+                    grid-column: auto;
+                    grid-template-columns: 1fr;
+                }
+                .skills-layout {
+                    grid-template-columns: 1fr;
+                }
+                footer .container {
+                    flex-direction: column;
+                    gap: 0.5rem;
+                    text-align: center;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- NAV -->
+        <nav>
+            <a href="#hero" class="nav-logo">MEL</a>
+            <ul class="nav-links">
+                <li><a href="#sobre-mi">Perfil</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- HERO -->
+        <section id="hero">
+            <div class="hero-inner">
+                <div class="hero-tag">Disponible para nuevas oportunidades</div>
+                <h1 class="hero-name">
+                    Mario Ernesto<br />
+                    <em>López Martínez</em>
+                </h1>
+                <p class="hero-sub">
+                    Ingeniero de Software Senior especializado en backend, IoT e
+                    integración de hardware. Más de 4 años construyendo sistemas
+                    en producción para transporte urbano, gobierno e industria.
+                </p>
+                <div class="hero-cta">
+                    <a href="#proyectos" class="btn btn-primary"
+                        >Ver proyectos</a
+                    >
+                    <a href="#contacto" class="btn btn-outline">Contactar</a>
+                </div>
+                <div class="hero-scroll">
+                    <div class="scroll-line"></div>
+                    <span>Scroll para explorar</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section id="sobre-mi">
+            <div class="container">
+                <div class="section-label reveal">Perfil profesional</div>
+                <div class="about-grid reveal">
+                    <div class="about-text">
+                        <h2>Sistemas que funcionan donde importa.</h2>
+                        <p>
+                            Me especializo en resolver problemas operativos
+                            reales: digitalizar procesos en campo, garantizar
+                            trazabilidad de datos y crear comunicación confiable
+                            entre dispositivos, servidores y sistemas externos.
+                        </p>
+                        <p>
+                            Mi experiencia abarca arquitectura completa de
+                            sistemas en producción — desde el firmware embebido
+                            hasta las APIs REST y los despliegues en la nube. He
+                            trabajado con hardware NFC/RFID, protocolos
+                            TCP/WebSockets y aplicaciones móviles Flutter/Dart.
+                        </p>
+                        <p>
+                            Egresado de la Universidad José Vasconcelos con
+                            tesis directamente aplicada en producción: el
+                            sistema de boleteras para Urban Tampico / TransPaís.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">4+</div>
+                            <div class="stat-label">
+                                Años de experiencia profesional en producción
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">25k</div>
+                            <div class="stat-label">
+                                Tarjetas estudiantiles procesadas en sistemas
+                                gubernamentales
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">
+                                Lenguajes y plataformas dominados
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">
+                                Proyectos entregados en entornos de producción
+                                real
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA -->
+        <section id="experiencia">
+            <div class="container">
+                <div class="section-label reveal">Trayectoria</div>
+
+                <div class="exp-item reveal">
+                    <div class="exp-meta">
+                        <div class="exp-date">Nov. 2021 – Actualidad</div>
+                        <div class="exp-company">Alttus TI</div>
+                        <div class="exp-location">San Luis Potosí, S.L.P.</div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-title">
+                            Ingeniero de Software Senior — Backend e IoT
+                        </div>
+                        <p class="exp-desc">
+                            Responsable técnico de backend, sistemas embebidos,
+                            IoT, bases de datos, aplicaciones móviles en
+                            Flutter/Dart e integración de hardware para
+                            soluciones de transporte y gobierno.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>
+                                Lideré técnicamente sistemas de boleteras,
+                                validadores y dispositivos de campo para
+                                transporte urbano e industrial, digitalizando
+                                operaciones completas desde unidades en
+                                producción.
+                            </li>
+                            <li>
+                                Diseñé arquitectura de comunicación
+                                campo-servidor mediante TCP y WebSockets para
+                                recibir, validar, procesar y almacenar tramas de
+                                hardware especializado.
+                            </li>
+                            <li>
+                                Implementé funcionalidades de prepago, venta
+                                digital, QR, NFC/RFID y HCE móvil con PN532,
+                                Raspberry Pi y tarjetas MIFARE DESFire EV2.
+                            </li>
+                            <li>
+                                Desarrollé una librería compartida
+                                <code
+                                    style="
+                                        font-size: 13px;
+                                        background: var(--tag-bg);
+                                        padding: 1px 5px;
+                                        border-radius: 3px;
+                                    "
+                                    >.so</code
+                                >
+                                en C para estandarizar lectura, escritura,
+                                recarga y descuento de saldo en tarjetas MIFARE
+                                desde Python.
+                            </li>
+                            <li>
+                                Participé en adecuaciones del sistema Cytibus
+                                para programas gubernamentales, habilitando
+                                operación con tarjetas Mi Pase y procesando más
+                                de 25,000 tarjetas estudiantiles.
+                            </li>
+                            <li>
+                                Desarrollé casi la totalidad del backend de
+                                conductor y cerca del 60% del backend de
+                                pasajero para una plataforma ride-hailing del
+                                Gobierno de San Luis Potosí en Flutter/Dart.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="exp-item reveal">
+                    <div class="exp-meta">
+                        <div class="exp-date">Ago. 2019 – Ago. 2023</div>
+                        <div class="exp-company">Univ. José Vasconcelos</div>
+                        <div class="exp-location">San Luis Potosí, S.L.P.</div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-title">
+                            Ingeniería en Software y Sistemas Computacionales
+                        </div>
+                        <p class="exp-desc">
+                            Formación sólida en fundamentos de ingeniería de
+                            software, bases de datos, redes y arquitectura de
+                            sistemas. Tesis aplicada directamente en producción.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>
+                                Tesis: Proyecto de boleteras para Urban Tampico
+                                / TransPaís — sistema real desplegado en
+                                producción.
+                            </li>
+                            <li>
+                                Cursos relevantes: Estructuras de Datos, Bases
+                                de Datos, POO, Ingeniería de Software, Sistemas
+                                Operativos, Redes, Desarrollo Web y Arquitectura
+                                de Software.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos">
+            <div class="container">
+                <div class="section-label reveal">Proyectos destacados</div>
+                <div class="projects-grid">
+                    <!-- MovieBot - Featured -->
+                    <div class="project-card featured reveal">
+                        <div>
+                            <div class="project-index">01</div>
+                            <div class="project-name">MovieBot</div>
+                            <p class="project-desc">
+                                Chatbot conversacional de recomendación de
+                                películas en español. Interpreta solicitudes
+                                ambiguas sobre géneros, actores, franquicias y
+                                años mediante LLMs con contexto de sesión,
+                                eliminando la fricción de búsquedas manuales.
+                            </p>
+                            <div class="project-stack">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">OpenAI API</span>
+                                <span class="tag">LangChain</span>
+                                <span class="tag">TMDb API</span>
+                            </div>
+                        </div>
+                        <div style="padding-top: 3.5rem">
+                            <p
+                                style="
+                                    font-size: 13.5px;
+                                    color: var(--muted);
+                                    line-height: 1.8;
+                                    margin-bottom: 1.2rem;
+                                "
+                            >
+                                Diseñé la solución conversacional para
+                                interpretar solicitudes complejas con contexto
+                                de sesión, generando respuestas naturales con
+                                sinopsis y fallback inteligente cuando la API no
+                                retorna resultados relevantes.
+                            </p>
+                            <p
+                                style="
+                                    font-size: 13.5px;
+                                    color: var(--muted);
+                                    line-height: 1.8;
+                                "
+                            >
+                                Integración completa de OpenAI, LangChain y TMDb
+                                para consultar películas reales y mantener
+                                coherencia conversacional en múltiples turnos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SofhIA -->
+                    <div class="project-card reveal">
+                        <div class="project-index">02</div>
+                        <div class="project-name">SofhIA</div>
+                        <p class="project-desc">
+                            API de Question Answering para consultar PDFs,
+                            videos de YouTube, URLs y texto directo. Convierte
+                            cualquier fuente de información en contenido
+                            consultable mediante extracción, embeddings y GPT.
+                        </p>
+                        <div class="project-stack">
+                            <span class="tag">Python</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Whisper</span>
+                            <span class="tag">OpenAI</span>
+                            <span class="tag">Embeddings</span>
+                        </div>
+                    </div>
+
+                    <!-- CaballosV3 -->
+                    <div class="project-card reveal">
+                        <div class="project-index">03</div>
+                        <div class="project-name">CaballosV3</div>
+                        <p class="project-desc">
+                            HMI con visión artificial para cronometraje
+                            automático en carreras de barriles. Detecta
+                            visualmente el paso del caballo para iniciar/detener
+                            el cronómetro con evidencia fotográfica e historial
+                            de eventos.
+                        </p>
+                        <div class="project-stack">
+                            <span class="tag">Python</span>
+                            <span class="tag">PyQt5</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Visión artificial</span>
+                        </div>
+                    </div>
+
+                    <!-- EDM_HMI -->
+                    <div class="project-card reveal">
+                        <div class="project-index">04</div>
+                        <div class="project-name">EDM_HMI</div>
+                        <p class="project-desc">
+                            HMI industrial para control de ciclos de limpieza
+                            con selección de productos, tiempos configurables de
+                            inmersión y escurrido, control GPIO de hardware y
+                            envío de registros a servidor vía TCP.
+                        </p>
+                        <div class="project-stack">
+                            <span class="tag">Python</span>
+                            <span class="tag">PyQt5</span>
+                            <span class="tag">Raspberry Pi</span>
+                            <span class="tag">GPIO</span>
+                            <span class="tag">TCP Sockets</span>
+                        </div>
+                    </div>
+
+                    <!-- Visualizador 3D -->
+                    <div
+                        class="project-card reveal"
+                        style="grid-column: 1 / -1"
+                    >
+                        <div
+                            style="
+                                display: grid;
+                                grid-template-columns: 1fr 1fr;
+                                gap: 2rem;
+                                align-items: start;
+                            "
+                        >
+                            <div>
+                                <div class="project-index">05</div>
+                                <div class="project-name">
+                                    Visualizador de Imágenes y Análisis 3D
+                                </div>
+                                <p class="project-desc">
+                                    Aplicación científica de escritorio para
+                                    visualización, procesamiento y
+                                    representación 3D de datos de fase.
+                                    Automatiza análisis de datos mediante
+                                    filtrado, gráficos avanzados y exportación
+                                    de coordenadas.
+                                </p>
+                                <div class="project-stack">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">PyQt5</span>
+                                    <span class="tag">Matplotlib</span>
+                                    <span class="tag">Análisis científico</span>
+                                </div>
+                            </div>
+                            <div style="padding-top: 3.5rem">
+                                <p
+                                    style="
+                                        font-size: 13.5px;
+                                        color: var(--muted);
+                                        line-height: 1.8;
+                                    "
+                                >
+                                    Interfaz diseñada para perfiles no técnicos,
+                                    con manipulación de parámetros,
+                                    visualización por perfiles y exportación de
+                                    resultados. Herramienta usada en contexto de
+                                    investigación.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+            <div class="container">
+                <div class="section-label reveal">Stack técnico</div>
+                <div class="skills-layout">
+                    <div class="skill-group reveal">
+                        <h3>Lenguajes</h3>
+                        <ul>
+                            <li>
+                                <strong>Python</strong> — Backend, IoT, visión
+                                artificial, IA
+                            </li>
+                            <li>
+                                <strong>Dart / Flutter</strong> — Aplicaciones
+                                móviles Android
+                            </li>
+                            <li>
+                                <strong>C</strong> — Librerías .so, sistemas
+                                embebidos
+                            </li>
+                            <li>
+                                <strong>SQL</strong> — Diseño y modelado
+                                relacional
+                            </li>
+                            <li><strong>PHP</strong> — Web backend</li>
+                            <li>
+                                <strong>Bash</strong> — Automatización y
+                                scripting
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3>Backend e integración</h3>
+                        <ul>
+                            <li>
+                                <strong>Flask</strong> — APIs REST, webservices
+                            </li>
+                            <li>
+                                <strong>TCP / WebSockets</strong> — Comunicación
+                                campo-servidor
+                            </li>
+                            <li>
+                                <strong>Procesamiento de tramas</strong> — Sumas
+                                de verificación, parsing
+                            </li>
+                            <li>
+                                <strong>JSON</strong> — Integración con sistemas
+                                externos
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3>Embedded / IoT / Hardware</h3>
+                        <ul>
+                            <li>
+                                <strong>Raspberry Pi</strong> — GPIO, RS485,
+                                control industrial
+                            </li>
+                            <li>
+                                <strong>PN532</strong> — NFC/RFID, HCE móvil
+                            </li>
+                            <li>
+                                <strong>MIFARE DESFire EV2</strong> — libnfc,
+                                libfreefare
+                            </li>
+                            <li>
+                                <strong>Arduino Mega</strong> — Sistemas
+                                embebidos
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3>Bases de datos y cloud</h3>
+                        <ul>
+                            <li>
+                                <strong>SQL Server</strong> — Producción
+                                empresarial
+                            </li>
+                            <li><strong>MySQL</strong> — Web y APIs</li>
+                            <li>
+                                <strong>SQLite</strong> — Dispositivos de campo
+                            </li>
+                            <li>
+                                <strong>Azure / AWS</strong> — Despliegue y
+                                servicios cloud
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3>IA y visión artificial</h3>
+                        <ul>
+                            <li>
+                                <strong>OpenAI API</strong> — GPT, embeddings
+                            </li>
+                            <li>
+                                <strong>LangChain</strong> — Cadenas
+                                conversacionales
+                            </li>
+                            <li>
+                                <strong>Whisper</strong> — Transcripción de
+                                audio
+                            </li>
+                            <li>
+                                <strong>OpenCV</strong> — Detección de
+                                movimiento, cronometraje
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3>Herramientas y plataformas</h3>
+                        <ul>
+                            <li>
+                                <strong>Git / GitHub</strong> — Control de
+                                versiones
+                            </li>
+                            <li>
+                                <strong>Linux</strong> — Entorno de desarrollo
+                                principal
+                            </li>
+                            <li>
+                                <strong>Android Studio</strong> — Desarrollo
+                                Flutter
+                            </li>
+                            <li>
+                                <strong>PyQt5</strong> — Interfaces de
+                                escritorio e HMI
+                            </li>
+                            <li>
+                                <strong>Español</strong> nativo ·
+                                <strong>Inglés</strong> B1
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+            <div class="container">
+                <div class="section-label reveal">Contacto</div>
+                <div class="contact-inner reveal">
+                    <h2>Hablemos de tu próximo proyecto.</h2>
+                    <p>
+                        Estoy disponible para roles de ingeniería backend, IoT y
+                        sistemas embebidos. Si tienes un problema técnico
+                        complejo que resolver, escríbeme.
+                    </p>
+                    <div class="contact-links">
+                        <a
+                            href="mailto:marioernestolomar@proton.me"
+                            class="contact-link"
+                        >
+                            <div>
+                                <div
+                                    style="font-weight: 500; margin-bottom: 3px"
+                                >
+                                    Email
+                                </div>
+                                <span>marioernestolomar@proton.me</span>
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </a>
+                        <a
+                            href="https://linkedin.com/in/ernestolomar"
+                            target="_blank"
+                            rel="noopener"
+                            class="contact-link"
+                        >
+                            <div>
+                                <div
+                                    style="font-weight: 500; margin-bottom: 3px"
+                                >
+                                    LinkedIn
+                                </div>
+                                <span>linkedin.com/in/ernestolomar</span>
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </a>
+                        <a
+                            href="https://github.com/ErnestoLomar"
+                            target="_blank"
+                            rel="noopener"
+                            class="contact-link"
+                        >
+                            <div>
+                                <div
+                                    style="font-weight: 500; margin-bottom: 3px"
+                                >
+                                    GitHub
+                                </div>
+                                <span>github.com/ErnestoLomar</span>
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </a>
+                        <a href="tel:4446065366" class="contact-link">
+                            <div>
+                                <div
+                                    style="font-weight: 500; margin-bottom: 3px"
+                                >
+                                    Teléfono
+                                </div>
+                                <span
+                                    >444 606 5366 — San Luis Potosí,
+                                    S.L.P.</span
+                                >
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="container">
+                <span>© 2026 Mario Ernesto López Martínez</span>
+                <span>San Luis Potosí, México</span>
+            </div>
+        </footer>
+
+        <script>
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((e) => {
+                        if (e.isIntersecting) {
+                            e.target.classList.add("visible");
+                        }
+                    });
+                },
+                { threshold: 0.1 },
+            );
+
+            document
+                .querySelectorAll(".reveal")
+                .forEach((el) => observer.observe(el));
+        </script>
+    </body>
 </html>
