@@ -7,7 +7,7 @@
         <title>Ernesto Lomar | Software Engineer · CEO @ Alttus TI · Founder @ LOMAR</title>
         <meta
             name="description"
-            content="Ernesto Lomar es Software Engineer, CEO de Alttus TI y Founder de LOMAR, especializado en Backend, IoT, Embedded Systems e integración de tecnología para operaciones reales."
+            content="Ernesto Lomar es Software Engineer, CEO de Alttus TI y Founder de LOMAR, especializado en Backend, IoT, Embedded Systems y liderazgo de plataformas de movilidad como Mi Taxi."
         />
         <meta name="author" content="Ernesto Lomar" />
         <meta name="robots" content="index, follow" />
@@ -616,6 +616,245 @@
                 margin: 4rem 0 1.5rem;
             }
 
+
+            /* FLAGSHIP CASE */
+            .flagship-case {
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 18px;
+                padding: clamp(1.75rem, 4vw, 3rem);
+                margin-bottom: 2.5rem;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .flagship-case::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                height: 3px;
+                background: var(--text);
+            }
+
+            .case-eyebrow {
+                font-size: 10px;
+                font-weight: 600;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 1rem;
+            }
+
+            .case-title {
+                font-family: "Playfair Display", serif;
+                font-size: clamp(2.4rem, 5vw, 4rem);
+                line-height: 1;
+                letter-spacing: -1.8px;
+                margin-bottom: 0.8rem;
+            }
+
+            .case-subtitle {
+                max-width: 760px;
+                color: var(--muted);
+                font-size: 15px;
+                line-height: 1.8;
+                margin-bottom: 1.25rem;
+            }
+
+            .case-meta {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.5rem 1.25rem;
+                font-size: 12px;
+                color: var(--muted);
+                margin-bottom: 2rem;
+            }
+
+            .case-meta strong {
+                color: var(--text);
+                font-weight: 600;
+            }
+
+            .case-stats {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 0.9rem;
+                margin: 2rem 0 2.5rem;
+            }
+
+            .case-stat {
+                background: var(--surface-soft);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                padding: 1.25rem;
+            }
+
+            .case-stat strong {
+                display: block;
+                font-family: "Playfair Display", serif;
+                font-size: 2rem;
+                line-height: 1;
+                letter-spacing: -0.7px;
+                margin-bottom: 0.45rem;
+            }
+
+            .case-stat span {
+                display: block;
+                color: var(--muted);
+                font-size: 11px;
+                line-height: 1.45;
+            }
+
+            .case-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+
+            .case-block {
+                border-top: 1px solid var(--border);
+                padding-top: 1.4rem;
+            }
+
+            .case-block.wide {
+                grid-column: 1 / -1;
+            }
+
+            .case-block h3 {
+                font-size: 12px;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                margin-bottom: 0.75rem;
+            }
+
+            .case-block p,
+            .case-block li {
+                color: var(--muted);
+                font-size: 13.5px;
+                line-height: 1.75;
+            }
+
+            .case-list {
+                list-style: none;
+                display: grid;
+                gap: 0.45rem;
+            }
+
+            .case-list li {
+                position: relative;
+                padding-left: 1.1rem;
+            }
+
+            .case-list li::before {
+                content: "–";
+                position: absolute;
+                left: 0;
+                color: var(--faint);
+            }
+
+            .case-ecosystem {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 0.75rem;
+                margin-top: 1rem;
+            }
+
+            .case-ecosystem div {
+                background: var(--surface-soft);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+                padding: 1rem;
+            }
+
+            .case-ecosystem strong {
+                display: block;
+                font-size: 12px;
+                margin-bottom: 0.35rem;
+            }
+
+            .case-ecosystem span {
+                display: block;
+                color: var(--muted);
+                font-size: 11px;
+                line-height: 1.55;
+            }
+
+            .case-flow {
+                display: grid;
+                grid-template-columns: repeat(7, minmax(88px, 1fr));
+                gap: 0.55rem;
+                align-items: center;
+                min-width: 760px;
+                margin-top: 1rem;
+            }
+
+            .case-flow-wrap {
+                overflow-x: auto;
+                padding-bottom: 0.25rem;
+            }
+
+            .case-flow-node {
+                background: var(--surface-soft);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+                padding: 0.85rem 0.7rem;
+                text-align: center;
+                min-height: 74px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 11px;
+                color: var(--muted);
+                line-height: 1.35;
+            }
+
+            .case-flow-arrow {
+                text-align: center;
+                color: var(--faint);
+            }
+
+            .case-highlight {
+                margin-top: 1.25rem;
+                padding: 1.25rem 1.35rem;
+                background: var(--surface-soft);
+                border-left: 3px solid var(--text);
+                border-radius: 0 8px 8px 0;
+                color: var(--muted);
+                font-size: 13.5px;
+                line-height: 1.8;
+            }
+
+            .case-highlight strong {
+                color: var(--text);
+                font-weight: 600;
+            }
+
+            @media (max-width: 820px) {
+                .case-stats,
+                .case-ecosystem {
+                    grid-template-columns: 1fr 1fr;
+                }
+
+                .case-grid {
+                    grid-template-columns: 1fr;
+                }
+
+                .case-block.wide {
+                    grid-column: auto;
+                }
+            }
+
+            @media (max-width: 560px) {
+                .case-stats,
+                .case-ecosystem {
+                    grid-template-columns: 1fr;
+                }
+            }
+
             /* SKILLS */
             .skills-layout {
                 display: grid;
@@ -1009,6 +1248,12 @@
                             tecnología aplicada principalmente a transporte,
                             dispositivos y operaciones de campo.
                         </p>
+                        <p>
+                            Entre los proyectos que actualmente dirijo se encuentra
+                            <strong>Mi Taxi</strong>, una plataforma integral de movilidad
+                            desarrollada por Alttus TI para la Secretaría de Comunicaciones
+                            y Transportes de San Luis Potosí.
+                        </p>
                         <a
                             class="leadership-link"
                             href="https://alttusti.com"
@@ -1102,10 +1347,19 @@
                                 tarjetas estudiantiles.
                             </li>
                             <li>
-                                Desarrollo de backend para una plataforma de
-                                ride-hailing del Gobierno de San Luis Potosí,
-                                incluyendo funcionalidades para conductor y pasajero
-                                integradas con aplicaciones Flutter/Dart.
+                                Liderazgo de <strong>Mi Taxi</strong>, plataforma integral
+                                de movilidad desarrollada por Alttus TI para la Secretaría
+                                de Comunicaciones y Transportes de San Luis Potosí:
+                                arquitectura general, coordinación de un equipo aproximado
+                                de 10 personas, priorización de producto, relación con el
+                                cliente institucional y salida a producción en agosto de
+                                2026.
+                            </li>
+                            <li>
+                                Participación técnica cercana en la aplicación de conductor
+                                y dirección continua del producto. Durante FENAPO, la
+                                plataforma superó 10,000 solicitudes y actualmente cuenta
+                                con más de 2,500 conductores y 7,500 pasajeros registrados.
                             </li>
                         </ul>
                     </div>
@@ -1187,19 +1441,204 @@
         <!-- PROYECTOS -->
         <section id="proyectos">
             <div class="container">
-                <div class="section-label reveal">Proyectos & casos técnicos</div>
+                <div class="section-label reveal">Proyectos, liderazgo & casos técnicos</div>
                 <h2 class="section-title reveal">
                     Sistemas donde software y operación se encuentran.
                 </h2>
                 <p class="section-intro reveal">
-                    Los proyectos principales están organizados por el tipo de
-                    problema resuelto, no por la cantidad de tecnologías utilizadas.
+                    Los proyectos principales están organizados por impacto, alcance y
+                    tipo de problema resuelto. Mi Taxi representa el punto donde
+                    ingeniería, producto, liderazgo y operación a escala se encontraron
+                    en un mismo proyecto.
                 </p>
+
+                <!-- FLAGSHIP CASE: MI TAXI -->
+                <article class="flagship-case reveal">
+                    <div class="case-eyebrow">
+                        Flagship case · Leadership · Product · Engineering
+                    </div>
+
+                    <h3 class="case-title">Mi Taxi</h3>
+
+                    <p class="case-subtitle">
+                        Plataforma integral de movilidad desarrollada por
+                        <strong>Alttus TI</strong> para la
+                        <strong>Secretaría de Comunicaciones y Transportes de San Luis
+                        Potosí</strong>. El proyecto digitaliza el ciclo completo de un
+                        servicio de taxi: solicitud, asignación, seguimiento, taxímetro,
+                        pago, seguridad, operación y analítica.
+                    </p>
+
+                    <div class="case-meta">
+                        <span><strong>Inicio:</strong> Octubre 2025</span>
+                        <span><strong>Producción:</strong> Agosto 2026</span>
+                        <span><strong>Estado:</strong> Activo</span>
+                        <span><strong>Equipo:</strong> ~10 personas</span>
+                        <span><strong>Rol:</strong> CEO · Arquitectura · Dirección de producto</span>
+                    </div>
+
+                    <div class="case-stats">
+                        <div class="case-stat">
+                            <strong>2,500+</strong>
+                            <span>Conductores registrados</span>
+                        </div>
+                        <div class="case-stat">
+                            <strong>7,500+</strong>
+                            <span>Pasajeros registrados</span>
+                        </div>
+                        <div class="case-stat">
+                            <strong>10,000+</strong>
+                            <span>Solicitudes durante FENAPO</span>
+                        </div>
+                        <div class="case-stat">
+                            <strong>3 s</strong>
+                            <span>Intervalo aproximado de actualización GPS</span>
+                        </div>
+                    </div>
+
+                    <div class="case-grid">
+                        <div class="case-block">
+                            <h3>Mi responsabilidad</h3>
+                            <p>
+                                Como CEO de Alttus TI, lideré el proyecto desde el
+                                levantamiento y priorización de requerimientos hasta la
+                                arquitectura general, planificación, coordinación del
+                                equipo, decisiones de producto, reuniones con la
+                                Secretaría, entregas, soporte y evolución en producción.
+                            </p>
+                            <p style="margin-top: 0.8rem">
+                                Además del rol directivo, mantuve una participación técnica
+                                cercana en el desarrollo de la aplicación para conductores
+                                y en las decisiones críticas sobre el comportamiento del
+                                sistema.
+                            </p>
+                        </div>
+
+                        <div class="case-block">
+                            <h3>Qué construyó Alttus TI</h3>
+                            <ul class="case-list">
+                                <li>Aplicación móvil para pasajeros.</li>
+                                <li>Aplicación móvil para conductores.</li>
+                                <li>Backend, APIs y lógica central de viajes.</li>
+                                <li>Dashboard web de operación y administración.</li>
+                                <li>GPS, mapas, rutas y asignación por proximidad.</li>
+                                <li>Tarifas, taxímetro digital y pagos en efectivo/tarjeta.</li>
+                                <li>Notificaciones, reportes, analítica y monitoreo.</li>
+                                <li>Funciones de seguridad, SOS y operación con C5.</li>
+                            </ul>
+                        </div>
+
+                        <div class="case-block wide">
+                            <h3>Ecosistema</h3>
+                            <div class="case-ecosystem">
+                                <div>
+                                    <strong>Passenger App</strong>
+                                    <span>Solicitud · Tracking · Tarifa · Pago · SOS · Historial · Calificación</span>
+                                </div>
+                                <div>
+                                    <strong>Driver App</strong>
+                                    <span>Disponibilidad · Viajes · Navegación · GPS · Taxímetro · Cobro</span>
+                                </div>
+                                <div>
+                                    <strong>Backend & APIs</strong>
+                                    <span>Usuarios · Viajes · Estados · Tarifas · Ubicación · Seguridad</span>
+                                </div>
+                                <div>
+                                    <strong>Operations Dashboard</strong>
+                                    <span>Unidades · Operadores · Pasajeros · Reportes · Incidencias · Métricas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="case-block wide">
+                            <h3>Flujo conceptual de un viaje</h3>
+                            <div class="case-flow-wrap">
+                                <div class="case-flow">
+                                    <div class="case-flow-node">Solicitud del pasajero</div>
+                                    <div class="case-flow-arrow">→</div>
+                                    <div class="case-flow-node">Asignación por proximidad</div>
+                                    <div class="case-flow-arrow">→</div>
+                                    <div class="case-flow-node">Tracking y llegada</div>
+                                    <div class="case-flow-arrow">→</div>
+                                    <div class="case-flow-node">Viaje · Taxímetro · Pago · Calificación</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="case-block">
+                            <h3>Engineering challenge · Taxímetro digital</h3>
+                            <p>
+                                En producción detectamos variaciones cuando algunos
+                                conductores bloqueaban el teléfono o salían de la app para
+                                utilizar otras aplicaciones. El cálculo no podía depender
+                                únicamente del ciclo visible de la interfaz.
+                            </p>
+                            <div class="case-highlight">
+                                <strong>Decisión:</strong> separar el proceso del taxímetro
+                                del ciclo de vida visible de la app para mantener el cálculo
+                                de distancia y tiempo aun cuando la aplicación no estuviera
+                                en primer plano o el dispositivo se encontrara bloqueado.
+                            </div>
+                        </div>
+
+                        <div class="case-block">
+                            <h3>Producción & FENAPO</h3>
+                            <p>
+                                La salida a producción exigió equilibrar tiempo, costo,
+                                estabilidad y escalabilidad. La prioridad fue liberar una
+                                base operativa robusta antes de incrementar el alcance
+                                funcional, manteniendo capacidad de evolución continua.
+                            </p>
+                            <div class="case-highlight">
+                                Durante FENAPO la plataforma registró
+                                <strong>más de 10,000 solicitudes</strong>, convirtiendo el
+                                lanzamiento en una prueba real de operación y capacidad de
+                                respuesta.
+                            </div>
+                        </div>
+
+                        <div class="case-block">
+                            <h3>Seguridad & operación</h3>
+                            <ul class="case-list">
+                                <li>Seguimiento de viajes y unidades mediante GPS.</li>
+                                <li>Validación de conductores y unidades.</li>
+                                <li>Botón SOS y mecanismos de emergencia.</li>
+                                <li>Comunicación y transmisión en tiempo real para atención de eventos.</li>
+                                <li>Colaboración operativa con C5 del Estado de San Luis Potosí.</li>
+                            </ul>
+                        </div>
+
+                        <div class="case-block">
+                            <h3>Integraciones & stack público</h3>
+                            <ul class="case-list">
+                                <li><strong>Flutter / Dart</strong> para las aplicaciones móviles.</li>
+                                <li><strong>Laravel</strong> para la plataforma web.</li>
+                                <li>Google Maps APIs para mapas, rutas y geolocalización.</li>
+                                <li>Firebase, SMS, correo y llamadas para comunicación.</li>
+                                <li>Pagos en efectivo y tarjeta.</li>
+                            </ul>
+                        </div>
+
+                        <div class="case-block wide">
+                            <h3>Por qué Mi Taxi fue un punto de inflexión</h3>
+                            <p>
+                                Mi Taxi fue el primer proyecto donde mi responsabilidad dejó
+                                de concentrarse únicamente en software y pasó a abarcar al
+                                mismo tiempo producto, equipo, cliente institucional,
+                                arquitectura y operación en producción. Me obligó a decidir
+                                qué priorizar, qué podía esperar y cómo encontrar equilibrio
+                                entre las necesidades del usuario, la estabilidad técnica,
+                                la escalabilidad, los tiempos y la sostenibilidad del
+                                proyecto.
+                            </p>
+                        </div>
+                    </div>
+                </article>
 
                 <div class="projects-grid">
                     <article class="project-card featured reveal">
                         <div>
-                            <div class="project-index">01</div>
+                            <div class="project-index">02</div>
                             <div class="project-name">
                                 Transportation IoT Platform
                             </div>
@@ -1234,7 +1673,7 @@
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-index">02</div>
+                        <div class="project-index">03</div>
                         <div class="project-name">
                             RFID / MIFARE DESFire Integration
                         </div>
@@ -1254,7 +1693,7 @@
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-index">03</div>
+                        <div class="project-index">04</div>
                         <div class="project-name">
                             Native RFID Library — C / Python
                         </div>
@@ -1273,7 +1712,7 @@
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-index">04</div>
+                        <div class="project-index">05</div>
                         <div class="project-name">EDM Industrial HMI</div>
                         <p class="project-desc">
                             HMI industrial para control de ciclos de limpieza con
@@ -1290,7 +1729,7 @@
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-index">05</div>
+                        <div class="project-index">06</div>
                         <div class="project-name">
                             Computer Vision Timing System
                         </div>
@@ -1312,7 +1751,7 @@
 
                 <div class="projects-grid">
                     <article class="project-card reveal">
-                        <div class="project-index">06</div>
+                        <div class="project-index">07</div>
                         <div class="project-name">MovieBot</div>
                         <p class="project-desc">
                             Chatbot conversacional de recomendación de películas en
@@ -1329,7 +1768,7 @@
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-index">07</div>
+                        <div class="project-index">08</div>
                         <div class="project-name">SofhIA</div>
                         <p class="project-desc">
                             API de Question Answering para consultar PDFs, videos de
@@ -1347,7 +1786,7 @@
 
                     <article class="project-card featured reveal">
                         <div>
-                            <div class="project-index">08</div>
+                            <div class="project-index">09</div>
                             <div class="project-name">
                                 Visualizador de Imágenes y Análisis 3D
                             </div>
